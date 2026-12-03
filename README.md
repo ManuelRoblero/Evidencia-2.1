@@ -195,7 +195,7 @@ Usuarios de demostración (contraseña `password`):
 
 ### Ejecutar pruebas manualmente
 
-El proyecto tiene 20 pruebas automatizadas con PHPUnit (83 verificaciones) en `tests/Feature/TuEquilibrioTest.php`. Cubren cobros, cancelaciones, corte de caja, horario, check-in, formularios y permisos por rol.
+El proyecto tiene 20 pruebas automatizadas con PHPUnit (83 verificaciones): 18 del producto en `tests/Feature/TuEquilibrioTest.php` y 2 de ejemplo de Laravel. Las del producto cubren cobros, cancelaciones, corte de caja, horario, check-in, formularios y permisos por rol.
 
 ```bash
 php artisan test                                   # todas las pruebas

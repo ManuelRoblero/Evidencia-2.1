@@ -410,7 +410,7 @@ Requerimientos que se implementarán en el futuro (etiqueta `fuera de alcance`):
 ## 8. Producto
 
 - **Paquete listo para instalar:** se publica en la sección [Releases](https://github.com/ManuelRoblero/Evidencia-2.1/releases) del repositorio. Incluye las dependencias y la interfaz ya compiladas; es el equivalente en PHP de un archivo WAR/JAR.
-- **Video de demostración:** muestra el cumplimiento de los requerimientos en el sistema funcionando.
+- **Video de demostración:** recorrido de 3 minutos por los 11 requerimientos de la fase 1 (R1 a R11) con el sistema funcionando, como Recepción y como Administrador.
 
 ---
 
